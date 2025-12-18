@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pasayloa ko, Genever 🌷</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      text-align: center;
+      color: #fff;
+    }
+    .card {
+      background: rgba(255, 255, 255, 0.18);
+      padding: 30px;
+      border-radius: 22px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+      max-width: 380px;
+    }
+    h1 {
+      font-size: 2.2rem;
+      margin-bottom: 10px;
+    }
+    p {
+      font-size: 1.1rem;
+      line-height: 1.6;
+    }
+    .cake {
+      font-size: 90px;
+      cursor: pointer;
+      margin: 20px 0;
+    }
+    .candles {
+      font-size: 1.5rem;
+      margin-bottom: 10px;
+    }
+    button {
+      background: #ff4d6d;
+      border: none;
+      padding: 12px 22px;
+      border-radius: 30px;
+      color: #fff;
+      font-size: 1rem;
+      cursor: pointer;
+      margin-top: 10px;
+    }
+    button:hover {
+      background: #ff1e4d;
+    }
+    .hidden {
+      display: none;
+    }
+    .music {
+      margin-top: 12px;
+      font-size: 0.95rem;
+      opacity: 0.9;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>Pasayloa ko, Genever 🌷</h1>
+
+    <p>
+      Kabalo ko nga nakasala ko, Genever.<br>
+      Usahay tungod sa akong kakulangon,<br>
+      napasakitan tika.<br>
+      Palihug dawata ni nga gamay nga cake 🌷<br>
+      ug ang tinuod nako nga paghingyo og pasaylo.
+    </p>
+
+    <div class="cake" onclick="addCandle()">🎂🌷</div>
+    <div class="candles" id="candles">Candles: 0</div>
+
+    <button onclick="forgive()">Pislita kung pasayloon mo ko 💕</button>
+
+    <p id="message" class="hidden">
+      Gihigugma tika kaayo, Genever ❤️<br>
+      Bisag usahay mag-overthink ka,<br>
+      ug bisan clingy ka — okay ra kaayo na nako.<br>
+      Soft ra kaayo imong kasing-kasing,<br>
+      ug di ko gusto nga masakitan ka tungod nako.<br><br>
+      Paningkamotan gyud nako nga mahimong mas maayo para nimo.
+    </p>
+
+    <p class="music">🎧 While reading this, please play<br><b>“Best Part – Daniel Caesar”</b></p>
+  </div>
+
+  <script>
+    let count = 0;
+
+    function addCandle() {
+      count++;
+      document.getElementById('candles').innerText = `Candles: ${count}`;
+    }
+
+    function forgive() {
+      document.getElementById('message').classList.remove('hidden');
+    }
+  </script>
+</body>
+</html>
+
